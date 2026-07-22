@@ -51,3 +51,5 @@ bun run scripts/seed-products.mjs
 # Query via team-db CLI
 team-db "SELECT * FROM products"
 ```
+
+## Branch Information
