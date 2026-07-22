@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" fill="none">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A84C" />
+      <stop offset="50%" stop-color="#D4B96A" />
+      <stop offset="100%" stop-color="#B8953A" />
+    </linearGradient>
+  </defs>
+  <!-- Gold accent bar -->
+  <rect x="0" y="0" width="400" height="3" rx="1.5" fill="url(#goldGradient)" />
+  <!-- Logo text -->
+  <text x="200" y="75" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#0B1A33" letter-spacing="-1">Luxe</text>
+  <text x="295" y="75" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="52" font-weight="400" fill="#C9A84C" letter-spacing="-1">Lane</text>
+  <!-- Subtle tagline -->
+  <text x="200" y="100" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#6B7280" letter-spacing="4">CURATED PREMIUM FASHION</text>
+</svg>
